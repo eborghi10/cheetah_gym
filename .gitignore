@@ -14,3 +14,9 @@ __pycache__/
 .venv
 venv/
 ENV/
+
+# Trained models and tensorboard logs
+models/
+logs/
+logs_new/
+*.pkl
